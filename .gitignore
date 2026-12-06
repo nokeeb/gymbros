@@ -1,0 +1,6 @@
+.env
+bin/
+obj/
+.vs/
+build/
+.dart_tool/
