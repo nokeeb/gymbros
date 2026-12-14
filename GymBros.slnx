@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="GymBros.Api/GymBros.Api.csproj" />
+  <Project Path="GymBros.Contracts/GymBros.Contracts.csproj" />
+  <Project Path="GymBros.Data/GymBros.Data.csproj" />
+  <Project Path="GymBros.Domain/GymBros.Domain.csproj" />
+  <Project Path="GymBros.Worker/GymBros.Worker.csproj" />
+</Solution>
